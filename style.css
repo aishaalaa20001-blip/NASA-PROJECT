@@ -1,0 +1,106 @@
+/* الأساسيات */
+/* Background Video */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2; /* خلف كل العناصر */
+}
+
+/* Dark Overlay (لجعل الكلام واضح فوق الفيديو) */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* طبقة غامقة شفافة */
+  z-index: -1; /* فوق الفيديو وتحت المحتوى */
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* Hero Section */
+.hero {
+    background-image: url('nnn.jpg'); /* صورة المقدمة */
+    background-size: cover;
+    background-position: center;
+    color: black;
+    text-align: center;
+    padding: 150px 20px; /*مسافه داخليه للمقدمه*/
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.5em;
+}
+
+/* Feature Section */
+.feature {
+    margin-top: 100px;/*تفصل الصوره عن المقدمه*/
+    text-align: center;
+    color: white;
+}
+
+.feature img {
+    width: 300px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.feature h2 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.feature p {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.feature a {
+    color: white ;
+}
+.learn-more-text {
+    color: #007BFF;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.learn-more-text:hover {
+    color: #0056b3;
+}
+
+/* صفحة التفاصيل (First Idea) */
+.details {
+    background-image: url('background.jpeg'); /* صورة الخلفية للفقرة */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 150px 20px;
+}
+
+.details h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.details p {
+    font-size: 1.5em;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+ 
